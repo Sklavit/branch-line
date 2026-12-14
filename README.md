@@ -1,5 +1,7 @@
 # Branch Line
 
+(!) Vibe-coded in Claude.
+
 A calm idle railway game for the browser. Link neighbouring stations, run trains, and fit parts drawn at random quality from the workshop.
 
 ## Play
